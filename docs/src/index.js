@@ -10,6 +10,9 @@ Add a class of flex-ctr to mainEl.
 
 Hint: Use the Element.classList API.*/
 // Part 1: Getting Started
+import "./styles.css";
+// Menu data structure
+
 const mainEl = document.querySelector('main');
 mainEl.style.backgroundColor = 'var(--main-bg)';
 mainEl.innerHTML = '<h1>DOM Manipulation</h1>';
